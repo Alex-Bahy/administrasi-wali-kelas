@@ -1,0 +1,48 @@
+# 🚀 UPLOAD KE GITHUB - 3 LANGKAH MUDAH
+
+## LANGKAH 1: PERSIAPAN
+1. Download & extract file proyek
+2. Pastikan sudah install Git: https://git-scm.com
+3. Buat akun GitHub: https://github.com
+
+## LANGKAH 2: BUAT REPOSITORY
+1. Login ke GitHub
+2. Klik tombol hijau "New"
+3. Isi:
+   - Repository name: `smk-administrasi-wali-kelas`
+   - Description: `Aplikasi Administrasi Wali Kelas SMK`
+   - Pilih: Public
+   - **JANGAN CENTANG APAPUN**
+4. Klik "Create repository"
+
+## LANGKAH 3: UPLOAD
+
+### 🖥️ WINDOWS:
+Double-click file: **`upload-github.bat`**
+
+### 🐧 MAC/LINUX:
+Jalankan: **`bash upload-github.sh`**
+
+### 📝 ATAU MANUAL:
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/[USERNAME]/smk-administrasi-wali-kelas.git
+git push -u origin main
+```
+
+## 🔑 PASSWORD GITHUB
+GitHub tidak pakai password biasa! Pakai **Personal Access Token**:
+
+1. Buka: https://github.com/settings/tokens
+2. Klik "Generate new token (classic)"
+3. Centang: `repo`
+4. Generate & copy token
+5. Pakai token sebagai password
+
+## ✅ SELESAI!
+Repository: `https://github.com/[USERNAME]/smk-administrasi-wali-kelas`
+
+---
+**Butuh bantuan?** Buka file `PANDUAN-UPLOAD-GITHUB.md` untuk panduan lengkap
